@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BrainRot Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui-top">
+    <div id="score">Score: 0</div>
+    <div id="coins">Coins: 0</div>
+  </div>
+
+  <canvas id="c"></canvas>
+
+  <div id="overlay" class="hidden">
+    <h1 id="overlay-title">Game Over</h1>
+    <div id="overlay-score">Score: 0</div>
+    <div class="buttons">
+      <button id="restartBtn">Rejouer</button>
+      <button id="shopBtn">Boutique</button>
+    </div>
+  </div>
+
+  <div id="shop" class="hidden">
+    <h2>Boutique</h2>
+    <div id="skins"></div>
+    <div class="shop-buttons">
+      <button id="equipBtn">Équiper</button>
+      <button id="backBtn">Retour</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
